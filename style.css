@@ -1,0 +1,88 @@
+body {
+    background: linear-gradient(135deg, #dbeafe, #bfdbfe);
+    font-family: 'Poppins', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+/* Main form container */
+.form-section {
+    width: 100%;
+    max-width: 420px;
+    background: rgba(255, 255, 255, 0.7);
+    backdrop-filter: blur(10px);
+    border-radius: 15px;
+    padding: 40px 30px;
+    box-shadow: 0 8px 28px rgba(0, 0, 0, 0.15);
+}
+
+/* Title */
+.form-section h1 {
+    text-align: center;
+    color: #1e3a8a;
+    font-size: 28px;
+    margin-bottom: 25px;
+    letter-spacing: 1px;
+    text-shadow: 1px 1px 2px rgba(30, 58, 138, 0.2);
+}
+
+/* Labels */
+.form-body label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 5px;
+    color: #1e40af;
+    font-weight: 600;
+}
+
+/* Input fields */
+.form-body input,
+.form-body textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #93c5fd;
+    border-radius: 8px;
+    background-color: rgba(255, 255, 255, 0.95);
+    outline: none;
+    transition: all 0.3s ease;
+    font-size: 14px;
+}
+
+.form-body input:focus,
+.form-body textarea:focus {
+    box-shadow: 0 0 6px #60a5fa;
+    background-color: #ffffff;
+    border-color: #3b82f6;
+}
+
+/* Submit button */
+.submitbtn {
+    margin-top: 20px;
+    width: 100%;
+    background: linear-gradient(135deg, #3b82f6, #1e3a8a);
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.submitbtn:hover {
+    background: linear-gradient(135deg, #1e3a8a, #3b82f6);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+/* Warning message */
+#warning {
+    text-align: center;
+    color: #ef4444;
+    font-weight: bold;
+    margin-top: 15px;
+}
